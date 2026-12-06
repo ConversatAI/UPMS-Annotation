@@ -7,7 +7,7 @@ UPMS (Universal Personal Memory System) is a local-first external memory system 
 
 This repository provides the structured annotation procedure, human verification guidelines, annotation schema, representative examples and annotation-quality results associated with UPMS. We use the [Multi-Session Chat (MSC) dataset](https://aclanthology.org/2022.acl-long.356/) (Xu et al., 2022) as the source dataset for extractor training and evaluation.
 
-This repository currently provides supporting research materials associated with the structured annotation procedure and human verification study. The complete UPMS implementation and experimental resources are planned for public release upon acceptance of the paper.
+This repository currently provides supporting research materials associated with the structured annotation procedure and human verification study. A sample of the extracted dataset is provided in the repository, preserving the original MSC training, validation, and test splits. The complete UPMS implementation and experimental resources are planned for public release upon acceptance of the paper.
 
 ## Table of Contents
 
